@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FootyAnalytics Pro</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#144bb8",
+            "background-light": "#f6f6f8",
+            "background-dark": "#0B0E14",
+            "surface-dark": "#161B22",
+            "border-dark": "#243047",
+          },
+          fontFamily: {
+            sans: ["Inter", "system-ui", "-apple-system", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          animation: {
+            "shimmer": "shimmer 2s infinite linear",
+            "float": "float 6s ease-in-out infinite",
+          },
+          keyframes: {
+            shimmer: {
+              "0%": { backgroundPosition: "-1000px 0" },
+              "100%": { backgroundPosition: "1000px 0" },
+            },
+            float: {
+              "0%, 100%": { transform: "translateY(0)" },
+              "50%": { transform: "translateY(-20px)" },
+            }
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #0B0E14; }
+    ::-webkit-scrollbar-thumb { background: #243047; border-radius: 10px; }
+    
+    .prose h1, .prose h2, .prose h3 { color: #f8fafc !important; }
+    .prose p, .prose li { color: #cbd5e1 !important; }
+    .prose strong { color: #f1f5f9 !important; }
+    .prose table { border-collapse: collapse; border: 1px solid #243047; }
+    .prose th, .prose td { border: 1px solid #243047; padding: 0.5rem; }
+    .prose th { background-color: #161B22; color: #60a5fa !important; }
+
+    .skeleton {
+      background: linear-gradient(90deg, #161B22 25%, #1e2631 50%, #161B22 75%);
+      background-size: 1000px 100%;
+      animation: shimmer 2s infinite linear;
+    }
+
+    .auth-bg-gradient {
+      background: radial-gradient(circle at 50% 50%, rgba(20, 75, 184, 0.15) 0%, rgba(11, 14, 20, 1) 70%);
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react-markdown": "https://esm.sh/react-markdown@^10.1.0",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2.39.7"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-background-dark text-slate-100 min-h-screen">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

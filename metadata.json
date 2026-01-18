@@ -1,0 +1,5 @@
+{
+  "name": "FootyAnalytics Pro",
+  "description": "Professional AI-powered football analysis and prediction dashboard with real-time data grounding via Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
